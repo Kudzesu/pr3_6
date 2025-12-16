@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Pokemon Fight - Random Battle</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="body">
+    <header>
+        <img class="logo"
+             title="Натисніть для рестарту гри"
+             src="./assets/Pokemon_logo.png"
+             alt="Pokemon"
+             id="logo-reset">
+    </header>
+    
+    <div class="playground">
+        <!-- Перший гравець (player1) -->
+        <div class="pokemon character">
+            <span class="lvl">Lv. 1</span>
+            <img src="" class="sprite" id="sprite-player1">
+            
+            <div class="details">
+                <h2 class="name" id="name-player1">Pokemon 1</h2>
+                <div class="type-indicator" id="type-player1"></div>
+                <div class="hp">
+                    <div class="bar">
+                        <div class="health" id="progressbar-player1"></div>
+                    </div>
+                    <span class="text" id="health-player1">100 / 100</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Керування -->
+        <div class="control">
+            <!-- Кнопки будуть додані динамічно -->
+        </div>
+
+        <!-- Другий гравець (player2) -->
+        <div class="pokemon enemy">
+            <span class="lvl">Lv. 1</span>
+            <img src="" class="sprite" id="sprite-player2">
+            
+            <div class="details">
+                <h2 class="name" id="name-player2">Pokemon 2</h2>
+                <div class="type-indicator" id="type-player2"></div>
+                <div class="hp">
+                    <div class="bar">
+                        <div class="health" id="progressbar-player2"></div>
+                    </div>
+                    <span class="text" id="health-player2">100 / 100</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Логи бою -->
+    <div id="logs" class="logs">
+        <div class="logs-header">Журнал бою</div>
+    </div>
+    
+    <div class="game-info">
+        <p>🎲 Кожна гра - нові випадкові покемони!</p>
+        <p>⚡ Кожна атака має обмежену кількість використань</p>
+        <p>🔄 Натисніть логотип для рестарту гри</p>
+    </div>
+</div>
+
+<div class="catch_screen"></div>
+
+<!-- Тільки один скрипт з типом module -->
+<script type="module" src="main.js"></script>
+</body>
+</html>
